@@ -1,0 +1,13 @@
+{
+  "name": "file-quarantine-service",
+  "version": "0.1.0",
+  "description": "Moves files that were detected as malware to a quarantine folder and puts a placeholder file in their place",
+  "main": "app.js",
+  "dependencies": {
+    "body-parser": "^1.19.0"
+  },
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
